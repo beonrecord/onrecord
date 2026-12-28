@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.beonrecord/onrecord",
+  "title": "On Record",
+  "description": "A data room where each claim shows who confirmed it, by name. Save claims, prepare questions.",
+  "version": "1.1.0",
+  "websiteUrl": "https://beonrecord.com/agents",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://beonrecord.com/mcp"
+    }
+  ]
+}
