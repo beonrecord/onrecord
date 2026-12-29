@@ -8,6 +8,17 @@ A company says it has a signed contract with a water utility. Is it true? Usuall
 
 This page is for connecting your assistant to [On Record](https://beonrecord.com). It can save the claims it reads, draft the question for the person who'd know, and tell you what came back. You press send. Only the person asked can say yes.
 
+## See how it works
+
+
+
+
+
+https://github.com/user-attachments/assets/88c4a7e5-559d-4c8d-8fe0-85811c4327f1
+
+
+From pasting the address to a customer's yes, in 38 seconds. No sound. The people and companies are made up.
+
 ## Connect
 
 One address, on every plan, including Free:
